@@ -1,0 +1,23 @@
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+}
+.nav__links {
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  right: 80px;
+  top: 30px;
+  list-style-type: none;
+}
+.nav__link {
+  flex-direction: column;
+  color: black;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  text-decoration: none;
+}
